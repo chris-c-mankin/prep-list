@@ -1,0 +1,8 @@
+@host=http://localhost:3000
+POST {{host}}/prep-task
+Content-Type: application/json
+
+{
+  "prepItemId": "fafdab7a-ab42-4d39-860a-c47dd81077ce",
+  "prepBoardId": "cadefa42-8340-45f0-9364-81b61121f3e4"
+}
